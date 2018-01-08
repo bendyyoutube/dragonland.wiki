@@ -29,10 +29,6 @@
 				  <p>Группа проекта [В]Контакте - http://vk.com/dragonlandms</p>
 				  <p>Сайт для покупки привилегии на сервере - http://pay-dragonland.mcdonate.ru</p>
         </selection>
-
-        <footer>
-        <a href="" title="DragonLand 2017">DragonLand 2017</a><br />Все права защищены
-        </footer>
         </div>
 </body>
 </html>

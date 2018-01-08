@@ -31,10 +31,6 @@
                    <p>Так же мы с радостью тебя ждём на нашем сервере, заходи!</p>
                    <h6>Сайт создал основатель проекта Mr.BENDY(Дмитрий Гобов)</h6>
         </selection>
-
-        <footer>
-        <a href="http://vk.com/dragonlandms" title="DragonLand 2017">DragonLand 2017</a><br />Все права защищены
-        </footer>
         </div>
 </body>
 </html>

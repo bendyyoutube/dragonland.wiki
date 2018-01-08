@@ -28,10 +28,6 @@
 				  <p>Основатель - MrBENDY_YT(Дмитрий)
 				  <p>В будущем список будет пополняться!</p>
         </selection>
-
-        <footer>
-        <a href="" title="DragonLand 2017">DragonLand 2017</a><br />Все права защищены
-        </footer>
         </div>
 </body>
 </html>
